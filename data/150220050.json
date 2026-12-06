@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29T01:07:26.729530+00:00",
-    "data": {
-      "id_stacji": "150220050",
-      "stacja": "Harasiuki",
-      "rzeka": "Tanew",
-      "wojewodztwo": "podkarpackie",
-      "lon": "22.4739",
-      "lat": "50.4775",
-      "rok_zalozenia_stacji": "1904",
-      "rzedna_zerawodowskazu": "164.678",
-      "kilometr_biegu_rzeki": "18.88",
-      "stan_alarmowy": "330",
-      "stan_ostrzegawczy": "270",
-      "stan_wody": "95",
-      "stan_wody_data_pomiaru": "2026-11-28 21:50:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "6.2",
-      "przeplyw_data": "2026-11-28 21:50:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-11-24 09:50:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-09-14 15:50:00"
-    }
-  },
-  {
     "timestamp": "2026-11-29T09:16:07.779834+00:00",
     "data": {
       "id_stacji": "150220050",
@@ -383,6 +357,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "4.04",
       "przeplyw_data": "2026-12-05 23:10:00",
+      "zjawisko_lodowe": "6",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:30:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-02 11:30:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-06T04:12:49.282249+00:00",
+    "data": {
+      "id_stacji": "150220050",
+      "stacja": "Harasiuki",
+      "rzeka": "Tanew",
+      "wojewodztwo": "podkarpackie",
+      "lon": "22.4739",
+      "lat": "50.4775",
+      "rok_zalozenia_stacji": "1904",
+      "rzedna_zerawodowskazu": "164.678",
+      "kilometr_biegu_rzeki": "18.88",
+      "stan_alarmowy": "330",
+      "stan_ostrzegawczy": "270",
+      "stan_wody": "89",
+      "stan_wody_data_pomiaru": "2026-12-06 03:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "4.04",
+      "przeplyw_data": "2026-12-06 03:50:00",
       "zjawisko_lodowe": "6",
       "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:30:00",
       "zjawisko_zarastania": "0",
