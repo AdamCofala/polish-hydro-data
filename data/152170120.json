@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30T09:39:58.847740+00:00",
-    "data": {
-      "id_stacji": "152170120",
-      "stacja": "Samarzewo",
-      "rzeka": "Wrześnica",
-      "wojewodztwo": "wielkopolskie",
-      "lon": "17.7431",
-      "lat": "52.2233",
-      "rok_zalozenia_stacji": "1958",
-      "rzedna_zerawodowskazu": "76.47",
-      "kilometr_biegu_rzeki": "4.2",
-      "stan_alarmowy": null,
-      "stan_ostrzegawczy": null,
-      "stan_wody": "119",
-      "stan_wody_data_pomiaru": "2026-11-30 09:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "0.36",
-      "przeplyw_data": "2026-11-30 09:10:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-03-11 11:50:00",
-      "zjawisko_zarastania": "213",
-      "zjawisko_zarastania_data_pomiaru": "2026-10-26 10:50:00"
-    }
-  },
-  {
     "timestamp": "2026-11-30T23:13:57.116799+00:00",
     "data": {
       "id_stacji": "152170120",
@@ -383,6 +357,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "0.21",
       "przeplyw_data": "2026-12-07 02:50:00",
+      "zjawisko_lodowe": "3",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-02 12:00:00",
+      "zjawisko_zarastania": "2",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-02 12:00:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-07T14:02:58.611034+00:00",
+    "data": {
+      "id_stacji": "152170120",
+      "stacja": "Samarzewo",
+      "rzeka": "Wrześnica",
+      "wojewodztwo": "wielkopolskie",
+      "lon": "17.7431",
+      "lat": "52.2233",
+      "rok_zalozenia_stacji": "1958",
+      "rzedna_zerawodowskazu": "76.47",
+      "kilometr_biegu_rzeki": "4.2",
+      "stan_alarmowy": null,
+      "stan_ostrzegawczy": null,
+      "stan_wody": "120",
+      "stan_wody_data_pomiaru": "2026-12-07 13:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "0.19",
+      "przeplyw_data": "2026-12-07 13:30:00",
       "zjawisko_lodowe": "3",
       "zjawisko_lodowe_data_pomiaru": "2026-12-02 12:00:00",
       "zjawisko_zarastania": "2",

@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30T09:39:58.847740+00:00",
-    "data": {
-      "id_stacji": "151150150",
-      "stacja": "Nowa Sól",
-      "rzeka": "Odra",
-      "wojewodztwo": "lubuskie",
-      "lon": "15.7217",
-      "lat": "51.8022",
-      "rok_zalozenia_stacji": "1916",
-      "rzedna_zerawodowskazu": "58.95",
-      "kilometr_biegu_rzeki": "333.15",
-      "stan_alarmowy": "450",
-      "stan_ostrzegawczy": "400",
-      "stan_wody": "145",
-      "stan_wody_data_pomiaru": "2026-11-30 09:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "87",
-      "przeplyw_data": "2026-11-30 09:10:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-11-29 06:00:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-03 10:40:00"
-    }
-  },
-  {
     "timestamp": "2026-11-30T23:13:57.116799+00:00",
     "data": {
       "id_stacji": "151150150",
@@ -387,6 +361,32 @@
       "zjawisko_lodowe_data_pomiaru": "2026-11-29 06:00:00",
       "zjawisko_zarastania": "0",
       "zjawisko_zarastania_data_pomiaru": "2026-11-03 10:40:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-07T14:02:58.611034+00:00",
+    "data": {
+      "id_stacji": "151150150",
+      "stacja": "Nowa Sól",
+      "rzeka": "Odra",
+      "wojewodztwo": "lubuskie",
+      "lon": "15.7217",
+      "lat": "51.8022",
+      "rok_zalozenia_stacji": "1916",
+      "rzedna_zerawodowskazu": "58.95",
+      "kilometr_biegu_rzeki": "333.15",
+      "stan_alarmowy": "450",
+      "stan_ostrzegawczy": "400",
+      "stan_wody": "104",
+      "stan_wody_data_pomiaru": "2026-12-07 13:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "56.5",
+      "przeplyw_data": "2026-12-07 13:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-07 11:40:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-07 11:40:00"
     }
   }
 ]
