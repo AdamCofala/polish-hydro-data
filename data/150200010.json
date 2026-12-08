@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T12:03:28.159088+00:00",
-    "data": {
-      "id_stacji": "150200010",
-      "stacja": "Mniszek",
-      "rzeka": "Biała Nida",
-      "wojewodztwo": "świętokrzyskie",
-      "lon": "20.285",
-      "lat": "50.7275",
-      "rok_zalozenia_stacji": "1955",
-      "rzedna_zerawodowskazu": "217.837",
-      "kilometr_biegu_rzeki": "125.05",
-      "stan_alarmowy": "310",
-      "stan_ostrzegawczy": "270",
-      "stan_wody": "160",
-      "stan_wody_data_pomiaru": "2026-12-01 11:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "0.71",
-      "przeplyw_data": "2026-12-01 11:30:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-03-09 09:50:00",
-      "zjawisko_zarastania": "101",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-03 09:40:00"
-    }
-  },
-  {
     "timestamp": "2026-12-02T11:10:04.580591+00:00",
     "data": {
       "id_stacji": "150200010",
@@ -383,6 +357,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "0.65",
       "przeplyw_data": "2026-12-08 03:10:00",
+      "zjawisko_lodowe": "3",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:20:00",
+      "zjawisko_zarastania": "101",
+      "zjawisko_zarastania_data_pomiaru": "2026-11-03 09:40:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-08T15:19:46.604758+00:00",
+    "data": {
+      "id_stacji": "150200010",
+      "stacja": "Mniszek",
+      "rzeka": "Biała Nida",
+      "wojewodztwo": "świętokrzyskie",
+      "lon": "20.285",
+      "lat": "50.7275",
+      "rok_zalozenia_stacji": "1955",
+      "rzedna_zerawodowskazu": "217.837",
+      "kilometr_biegu_rzeki": "125.05",
+      "stan_alarmowy": "310",
+      "stan_ostrzegawczy": "270",
+      "stan_wody": "156",
+      "stan_wody_data_pomiaru": "2026-12-08 14:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "0.69",
+      "przeplyw_data": "2026-12-08 14:50:00",
       "zjawisko_lodowe": "3",
       "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:20:00",
       "zjawisko_zarastania": "101",

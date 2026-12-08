@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T12:03:28.159088+00:00",
-    "data": {
-      "id_stacji": "152200010",
-      "stacja": "Kęszyce",
-      "rzeka": "Rawka",
-      "wojewodztwo": "łódzkie",
-      "lon": "20.1314",
-      "lat": "52.1358",
-      "rok_zalozenia_stacji": "1929",
-      "rzedna_zerawodowskazu": "76.905",
-      "kilometr_biegu_rzeki": "3.1",
-      "stan_alarmowy": "400",
-      "stan_ostrzegawczy": "350",
-      "stan_wody": "261",
-      "stan_wody_data_pomiaru": "2026-12-01 11:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "4.18",
-      "przeplyw_data": "2026-12-01 11:30:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-03-26 12:40:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-10-08 08:00:00"
-    }
-  },
-  {
     "timestamp": "2026-12-02T11:10:04.580591+00:00",
     "data": {
       "id_stacji": "152200010",
@@ -383,6 +357,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "3.5",
       "przeplyw_data": "2026-12-08 03:10:00",
+      "zjawisko_lodowe": "3",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:20:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-10-08 08:00:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-08T15:19:46.604758+00:00",
+    "data": {
+      "id_stacji": "152200010",
+      "stacja": "Kęszyce",
+      "rzeka": "Rawka",
+      "wojewodztwo": "łódzkie",
+      "lon": "20.1314",
+      "lat": "52.1358",
+      "rok_zalozenia_stacji": "1929",
+      "rzedna_zerawodowskazu": "76.905",
+      "kilometr_biegu_rzeki": "3.1",
+      "stan_alarmowy": "400",
+      "stan_ostrzegawczy": "350",
+      "stan_wody": "248",
+      "stan_wody_data_pomiaru": "2026-12-08 14:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "3.23",
+      "przeplyw_data": "2026-12-08 14:50:00",
       "zjawisko_lodowe": "3",
       "zjawisko_lodowe_data_pomiaru": "2026-12-02 11:20:00",
       "zjawisko_zarastania": "0",

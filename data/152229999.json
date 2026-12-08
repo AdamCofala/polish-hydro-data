@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T12:03:28.159088+00:00",
-    "data": {
-      "id_stacji": "152229999",
-      "stacja": "Małkinia",
-      "rzeka": "Bug",
-      "wojewodztwo": "mazowieckie",
-      "lon": "22.0161",
-      "lat": "52.6742",
-      "rok_zalozenia_stacji": "1878",
-      "rzedna_zerawodowskazu": "95.692",
-      "kilometr_biegu_rzeki": "84.72",
-      "stan_alarmowy": "430",
-      "stan_ostrzegawczy": "350",
-      "stan_wody": "103",
-      "stan_wody_data_pomiaru": "2026-12-01 11:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "33.9",
-      "przeplyw_data": "2026-12-01 11:30:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-11-03 11:00:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-07-09 10:40:00"
-    }
-  },
-  {
     "timestamp": "2026-12-02T11:10:04.580591+00:00",
     "data": {
       "id_stacji": "152229999",
@@ -383,6 +357,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "34.7",
       "przeplyw_data": "2026-12-08 03:10:00",
+      "zjawisko_lodowe": "4",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-04 11:40:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-07-09 10:40:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-08T15:19:46.604758+00:00",
+    "data": {
+      "id_stacji": "152229999",
+      "stacja": "Małkinia",
+      "rzeka": "Bug",
+      "wojewodztwo": "mazowieckie",
+      "lon": "22.0161",
+      "lat": "52.6742",
+      "rok_zalozenia_stacji": "1878",
+      "rzedna_zerawodowskazu": "95.692",
+      "kilometr_biegu_rzeki": "84.72",
+      "stan_alarmowy": "430",
+      "stan_ostrzegawczy": "350",
+      "stan_wody": "116",
+      "stan_wody_data_pomiaru": "2026-12-08 14:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "34",
+      "przeplyw_data": "2026-12-08 14:50:00",
       "zjawisko_lodowe": "4",
       "zjawisko_lodowe_data_pomiaru": "2026-12-04 11:40:00",
       "zjawisko_zarastania": "0",
