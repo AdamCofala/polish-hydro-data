@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T13:43:24.509050+00:00",
-    "data": {
-      "id_stacji": "151220130",
-      "stacja": "Biskupice",
-      "rzeka": "Giełczewka",
-      "wojewodztwo": null,
-      "lon": "22.9453",
-      "lat": "51.155",
-      "rok_zalozenia_stacji": "1955",
-      "rzedna_zerawodowskazu": "168.494",
-      "kilometr_biegu_rzeki": "6.53",
-      "stan_alarmowy": null,
-      "stan_ostrzegawczy": null,
-      "stan_wody": "195",
-      "stan_wody_data_pomiaru": "2026-12-03 13:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "0.93",
-      "przeplyw_data": "2026-12-03 13:10:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-03-05 10:50:00",
-      "zjawisko_zarastania": "112",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-05 13:00:00"
-    }
-  },
-  {
     "timestamp": "2026-12-04T08:29:07.787457+00:00",
     "data": {
       "id_stacji": "151220130",
@@ -283,6 +257,32 @@
       "zjawisko_lodowe_data_pomiaru": "2026-03-05 10:50:00",
       "zjawisko_zarastania": "112",
       "zjawisko_zarastania_data_pomiaru": "2026-11-05 13:00:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-10T20:03:52.341759+00:00",
+    "data": {
+      "id_stacji": "151220130",
+      "stacja": "Biskupice",
+      "rzeka": "Giełczewka",
+      "wojewodztwo": null,
+      "lon": "22.9453",
+      "lat": "51.155",
+      "rok_zalozenia_stacji": "1955",
+      "rzedna_zerawodowskazu": "168.494",
+      "kilometr_biegu_rzeki": "6.53",
+      "stan_alarmowy": null,
+      "stan_ostrzegawczy": null,
+      "stan_wody": "208",
+      "stan_wody_data_pomiaru": "2026-12-10 19:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "0.94",
+      "przeplyw_data": "2026-12-10 19:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-10 07:40:00",
+      "zjawisko_zarastania": "102",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-10 07:40:00"
     }
   }
 ]
