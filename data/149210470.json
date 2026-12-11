@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-04T08:29:07.787457+00:00",
-    "data": {
-      "id_stacji": "149210470",
-      "stacja": "Miejsce piastowe",
-      "rzeka": "Lubatówka",
-      "wojewodztwo": null,
-      "lon": "21.7803",
-      "lat": "49.6311",
-      "rok_zalozenia_stacji": "2023",
-      "rzedna_zerawodowskazu": "281.195",
-      "kilometr_biegu_rzeki": "12.18",
-      "stan_alarmowy": null,
-      "stan_ostrzegawczy": null,
-      "stan_wody": "213",
-      "stan_wody_data_pomiaru": "2026-12-04 07:50:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": null,
-      "przeplyw_data": null,
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-11-04 08:30:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-04 08:30:00"
-    }
-  },
-  {
     "timestamp": "2026-12-04T17:21:21.524233+00:00",
     "data": {
       "id_stacji": "149210470",
@@ -439,6 +413,32 @@
       "zjawisko_lodowe_data_pomiaru": "2026-12-08 10:20:00",
       "zjawisko_zarastania": "0",
       "zjawisko_zarastania_data_pomiaru": "2026-12-08 10:20:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-11T10:33:18.968985+00:00",
+    "data": {
+      "id_stacji": "149210470",
+      "stacja": "Miejsce piastowe",
+      "rzeka": "Lubatówka",
+      "wojewodztwo": null,
+      "lon": "21.7803",
+      "lat": "49.6311",
+      "rok_zalozenia_stacji": "2023",
+      "rzedna_zerawodowskazu": "281.195",
+      "kilometr_biegu_rzeki": "12.18",
+      "stan_alarmowy": null,
+      "stan_ostrzegawczy": null,
+      "stan_wody": "216",
+      "stan_wody_data_pomiaru": "2026-12-11 09:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": null,
+      "przeplyw_data": null,
+      "zjawisko_lodowe": "3",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-11 09:00:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-11 09:00:00"
     }
   }
 ]
