@@ -1,5 +1,7 @@
 # Polish Hydrology Data Fetcher
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=poland-river-gauges)
+
 This project periodically fetches hydrological data from **IMGW (danepubliczne.imgw\.pl)** and stores it as JSON files for each monitoring station.
 
 It was created because **IMGW only shows the latest measurements and not the historical ones** (which you would need for creating water level charts, trend analysis, or hydrology research). This tool solves that by storing measurements over time.
