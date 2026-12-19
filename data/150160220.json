@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12T19:58:47.166147+00:00",
-    "data": {
-      "id_stacji": "150160220",
-      "stacja": "Bardo Śląskie",
-      "rzeka": "Nysa Kłodzka",
-      "wojewodztwo": "dolnośląskie",
-      "lon": "16.7397",
-      "lat": "50.5044",
-      "rok_zalozenia_stacji": "1889",
-      "rzedna_zerawodowskazu": "256.202",
-      "kilometr_biegu_rzeki": "113.14",
-      "stan_alarmowy": "250",
-      "stan_ostrzegawczy": "180",
-      "stan_wody": "56",
-      "stan_wody_data_pomiaru": "2026-12-12 19:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "12.6",
-      "przeplyw_data": "2026-12-12 19:30:00",
-      "zjawisko_lodowe": "9",
-      "zjawisko_lodowe_data_pomiaru": "2026-12-03 11:30:00",
-      "zjawisko_zarastania": "100",
-      "zjawisko_zarastania_data_pomiaru": "2026-12-03 11:30:00"
-    }
-  },
-  {
     "timestamp": "2026-12-13T08:27:57.727765+00:00",
     "data": {
       "id_stacji": "150160220",
@@ -539,6 +513,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "17.6",
       "przeplyw_data": "2026-12-19 17:50:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-17 12:10:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-17 12:10:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-19T21:36:43.981729+00:00",
+    "data": {
+      "id_stacji": "150160220",
+      "stacja": "Bardo Śląskie",
+      "rzeka": "Nysa Kłodzka",
+      "wojewodztwo": "dolnośląskie",
+      "lon": "16.7397",
+      "lat": "50.5044",
+      "rok_zalozenia_stacji": "1889",
+      "rzedna_zerawodowskazu": "256.202",
+      "kilometr_biegu_rzeki": "113.14",
+      "stan_alarmowy": "250",
+      "stan_ostrzegawczy": "180",
+      "stan_wody": "68",
+      "stan_wody_data_pomiaru": "2026-12-19 20:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "17.2",
+      "przeplyw_data": "2026-12-19 21:10:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-12-17 12:10:00",
       "zjawisko_zarastania": "0",
