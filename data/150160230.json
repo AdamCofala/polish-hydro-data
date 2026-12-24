@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T21:01:18.175155+00:00",
-    "data": {
-      "id_stacji": "150160230",
-      "stacja": "Lądek Zdrój",
-      "rzeka": "Biała Lądecka",
-      "wojewodztwo": "dolnośląskie",
-      "lon": "16.8703",
-      "lat": "50.3467",
-      "rok_zalozenia_stacji": "1889",
-      "rzedna_zerawodowskazu": "420.646",
-      "kilometr_biegu_rzeki": "23.04",
-      "stan_alarmowy": "120",
-      "stan_ostrzegawczy": "80",
-      "stan_wody": "38",
-      "stan_wody_data_pomiaru": "2026-12-17 20:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "1.49",
-      "przeplyw_data": "2026-12-17 20:30:00",
-      "zjawisko_lodowe": "3",
-      "zjawisko_lodowe_data_pomiaru": "2026-12-07 07:40:00",
-      "zjawisko_zarastania": "0",
-      "zjawisko_zarastania_data_pomiaru": "2026-12-07 07:40:00"
-    }
-  },
-  {
     "timestamp": "2026-12-18T00:55:48.033796+00:00",
     "data": {
       "id_stacji": "150160230",
@@ -799,6 +773,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "2.4",
       "przeplyw_data": "2026-12-24 17:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-23 10:20:00",
+      "zjawisko_zarastania": "0",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-07 07:40:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-24T22:40:10.266431+00:00",
+    "data": {
+      "id_stacji": "150160230",
+      "stacja": "Lądek Zdrój",
+      "rzeka": "Biała Lądecka",
+      "wojewodztwo": "dolnośląskie",
+      "lon": "16.8703",
+      "lat": "50.3467",
+      "rok_zalozenia_stacji": "1889",
+      "rzedna_zerawodowskazu": "420.646",
+      "kilometr_biegu_rzeki": "23.04",
+      "stan_alarmowy": "120",
+      "stan_ostrzegawczy": "80",
+      "stan_wody": "45",
+      "stan_wody_data_pomiaru": "2026-12-24 22:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "2.25",
+      "przeplyw_data": "2026-12-24 22:10:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-12-23 10:20:00",
       "zjawisko_zarastania": "0",
