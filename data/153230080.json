@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T06:24:19.948227+00:00",
-    "data": {
-      "id_stacji": "153230080",
-      "stacja": "Sochonie",
-      "rzeka": "Czarna",
-      "wojewodztwo": "podlaskie",
-      "lon": "23.1806",
-      "lat": "53.2169",
-      "rok_zalozenia_stacji": "1980",
-      "rzedna_zerawodowskazu": "118.466",
-      "kilometr_biegu_rzeki": "4.01",
-      "stan_alarmowy": "120",
-      "stan_ostrzegawczy": "100",
-      "stan_wody": "84",
-      "stan_wody_data_pomiaru": "2026-12-18 05:50:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "0.97",
-      "przeplyw_data": "2026-12-18 06:10:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-12-10 07:30:00",
-      "zjawisko_zarastania": "110",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-04 07:30:00"
-    }
-  },
-  {
     "timestamp": "2026-12-18T13:13:31.512460+00:00",
     "data": {
       "id_stacji": "153230080",
@@ -721,6 +695,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "1.23",
       "przeplyw_data": "2026-12-25 02:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-10 07:30:00",
+      "zjawisko_zarastania": "100",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-23 11:20:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-25T10:11:45.577282+00:00",
+    "data": {
+      "id_stacji": "153230080",
+      "stacja": "Sochonie",
+      "rzeka": "Czarna",
+      "wojewodztwo": "podlaskie",
+      "lon": "23.1806",
+      "lat": "53.2169",
+      "rok_zalozenia_stacji": "1980",
+      "rzedna_zerawodowskazu": "118.466",
+      "kilometr_biegu_rzeki": "4.01",
+      "stan_alarmowy": "120",
+      "stan_ostrzegawczy": "100",
+      "stan_wody": "90",
+      "stan_wody_data_pomiaru": "2026-12-25 09:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "1.13",
+      "przeplyw_data": "2026-12-25 09:50:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-12-10 07:30:00",
       "zjawisko_zarastania": "100",
