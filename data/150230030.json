@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-23T03:34:58.561145+00:00",
-    "data": {
-      "id_stacji": "150230030",
-      "stacja": "Krzak",
-      "rzeka": "Łabuńka",
-      "wojewodztwo": null,
-      "lon": "23.1044",
-      "lat": "50.8025",
-      "rok_zalozenia_stacji": "1940",
-      "rzedna_zerawodowskazu": "190.628",
-      "kilometr_biegu_rzeki": "4.35",
-      "stan_alarmowy": null,
-      "stan_ostrzegawczy": null,
-      "stan_wody": "181",
-      "stan_wody_data_pomiaru": "2026-12-23 02:50:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "0.84",
-      "przeplyw_data": "2026-09-16 19:30:00",
-      "zjawisko_lodowe": "3",
-      "zjawisko_lodowe_data_pomiaru": "2026-12-03 10:40:00",
-      "zjawisko_zarastania": "202",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-16 13:00:00"
-    }
-  },
-  {
     "timestamp": "2026-12-23T11:18:14.994307+00:00",
     "data": {
       "id_stacji": "150230030",
@@ -643,6 +617,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "2.54",
       "przeplyw_data": "2026-12-30 01:10:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-28 11:40:00",
+      "zjawisko_zarastania": "102",
+      "zjawisko_zarastania_data_pomiaru": "2026-12-28 11:40:00"
+    }
+  },
+  {
+    "timestamp": "2026-12-30T08:31:10.518395+00:00",
+    "data": {
+      "id_stacji": "150230030",
+      "stacja": "Krzak",
+      "rzeka": "Łabuńka",
+      "wojewodztwo": null,
+      "lon": "23.1044",
+      "lat": "50.8025",
+      "rok_zalozenia_stacji": "1940",
+      "rzedna_zerawodowskazu": "190.628",
+      "kilometr_biegu_rzeki": "4.35",
+      "stan_alarmowy": null,
+      "stan_ostrzegawczy": null,
+      "stan_wody": "166",
+      "stan_wody_data_pomiaru": "2026-12-30 07:50:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "2.5",
+      "przeplyw_data": "2026-12-30 08:10:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-12-28 11:40:00",
       "zjawisko_zarastania": "102",
