@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T22:06:08.089764+00:00",
-    "data": {
-      "id_stacji": "153220140",
-      "stacja": "Przechody",
-      "rzeka": "Ełk (Kanał.Rudzki)",
-      "wojewodztwo": "podlaskie",
-      "lon": "22.5864",
-      "lat": "53.555",
-      "rok_zalozenia_stacji": "1958",
-      "rzedna_zerawodowskazu": "108.018",
-      "kilometr_biegu_rzeki": "11.45",
-      "stan_alarmowy": "360",
-      "stan_ostrzegawczy": "330",
-      "stan_wody": "194",
-      "stan_wody_data_pomiaru": "2026-12-25 21:20:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "5.12",
-      "przeplyw_data": "2026-12-25 21:50:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-11-16 09:00:00",
-      "zjawisko_zarastania": "100",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-16 09:00:00"
-    }
-  },
-  {
     "timestamp": "2026-12-26T02:33:07.853019+00:00",
     "data": {
       "id_stacji": "153220140",
@@ -461,6 +435,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "4.68",
       "przeplyw_data": "2027-01-01 17:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-11-16 09:00:00",
+      "zjawisko_zarastania": "100",
+      "zjawisko_zarastania_data_pomiaru": "2026-11-16 09:00:00"
+    }
+  },
+  {
+    "timestamp": "2027-01-01T23:59:10.372259+00:00",
+    "data": {
+      "id_stacji": "153220140",
+      "stacja": "Przechody",
+      "rzeka": "Ełk (Kanał.Rudzki)",
+      "wojewodztwo": "podlaskie",
+      "lon": "22.5864",
+      "lat": "53.555",
+      "rok_zalozenia_stacji": "1958",
+      "rzedna_zerawodowskazu": "108.018",
+      "kilometr_biegu_rzeki": "11.45",
+      "stan_alarmowy": "360",
+      "stan_ostrzegawczy": "330",
+      "stan_wody": "191",
+      "stan_wody_data_pomiaru": "2027-01-01 23:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "4.68",
+      "przeplyw_data": "2027-01-01 23:30:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-11-16 09:00:00",
       "zjawisko_zarastania": "100",
