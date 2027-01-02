@@ -1,31 +1,5 @@
 [
   {
-    "timestamp": "2026-12-26T02:33:07.853019+00:00",
-    "data": {
-      "id_stacji": "154200020",
-      "stacja": "Krosno",
-      "rzeka": "Drwęca Warmińska",
-      "wojewodztwo": "warmińsko-mazurskie",
-      "lon": "20.1728",
-      "lat": "54.1308",
-      "rok_zalozenia_stacji": "1999",
-      "rzedna_zerawodowskazu": "50.615",
-      "kilometr_biegu_rzeki": "15.13",
-      "stan_alarmowy": "400",
-      "stan_ostrzegawczy": "360",
-      "stan_wody": "183",
-      "stan_wody_data_pomiaru": "2026-12-26 01:50:00",
-      "temperatura_wody": null,
-      "temperatura_wody_data_pomiaru": null,
-      "przeplyw": "3.16",
-      "przeplyw_data": "2026-12-26 02:10:00",
-      "zjawisko_lodowe": "0",
-      "zjawisko_lodowe_data_pomiaru": "2026-12-02 10:00:00",
-      "zjawisko_zarastania": "100",
-      "zjawisko_zarastania_data_pomiaru": "2026-11-03 08:20:00"
-    }
-  },
-  {
     "timestamp": "2026-12-26T09:38:09.050599+00:00",
     "data": {
       "id_stacji": "154200020",
@@ -669,6 +643,32 @@
       "temperatura_wody_data_pomiaru": null,
       "przeplyw": "4.64",
       "przeplyw_data": "2027-01-01 23:30:00",
+      "zjawisko_lodowe": "0",
+      "zjawisko_lodowe_data_pomiaru": "2026-12-02 10:00:00",
+      "zjawisko_zarastania": "100",
+      "zjawisko_zarastania_data_pomiaru": "2026-11-03 08:20:00"
+    }
+  },
+  {
+    "timestamp": "2027-01-02T05:53:34.370180+00:00",
+    "data": {
+      "id_stacji": "154200020",
+      "stacja": "Krosno",
+      "rzeka": "Drwęca Warmińska",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "lon": "20.1728",
+      "lat": "54.1308",
+      "rok_zalozenia_stacji": "1999",
+      "rzedna_zerawodowskazu": "50.615",
+      "kilometr_biegu_rzeki": "15.13",
+      "stan_alarmowy": "400",
+      "stan_ostrzegawczy": "360",
+      "stan_wody": "200",
+      "stan_wody_data_pomiaru": "2027-01-02 05:20:00",
+      "temperatura_wody": null,
+      "temperatura_wody_data_pomiaru": null,
+      "przeplyw": "4.48",
+      "przeplyw_data": "2027-01-02 05:30:00",
       "zjawisko_lodowe": "0",
       "zjawisko_lodowe_data_pomiaru": "2026-12-02 10:00:00",
       "zjawisko_zarastania": "100",
